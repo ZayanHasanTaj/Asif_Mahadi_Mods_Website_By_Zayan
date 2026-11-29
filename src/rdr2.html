@@ -1,0 +1,1433 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="/src/Images/AsifLogo.png" />
+    <link rel="stylesheet" href="/src/output.css" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet"/>
+    <title>Asif Mahadi</title>
+  </head>
+  <body class="bg-black w-full bg-fixed min-h-screen bg-no-repeat bg-cover bg-center font-inter text-text"> <!-- bg-[url(/src/Images/carl-raw-m3hn2Kn5Bns-unsplash.jpg)]  -->
+
+    <!-- Backdrop -->
+    <div
+      id="menuBackdrop"
+      class="fixed inset-0 backdrop-blur-lg bg-primary-text/10 opacity-0 pointer-events-none transition-all duration-300 z-40">
+    </div>
+
+    <div class="sectionNav">
+      <div
+        class="nav bg-bg text-text h-15 flex justify-between items-center px-5 w-full fixed top-0 sm:h-20 z-50"
+      >
+        <div class="left flex justify-around gap-25 items-center">
+          <a
+            href="/src/index.html"
+            class="text-2xl font-bold text-text drop-shadow-[0_0_10px_#B0E4CC] transition-all duration-300 hover:drop-shadow-[0_0_12px_#B0E4CC]"
+            >Asif Mahadi</a
+          >
+          <ul class="gap-10 hidden xl:flex">
+
+  <!-- Games -->
+  <li
+    id="liGames"
+    class="relative flex justify-center items-center gap-1 text-md font-light transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full cursor-pointer"
+  >
+    Games
+    <i id="gameAngle" class="fa-solid fa-angle-down transition-all duration-300"></i>
+  </li>
+
+  <!-- Mods -->
+  <li
+    id="liMods"
+    class="relative flex justify-center items-center gap-1 text-md font-light transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full cursor-pointer"
+  >
+    Mods
+    <i id="modAngle" class="fa-solid fa-angle-down transition-all duration-300"></i>
+  </li>
+
+  <!-- Media -->
+  <li
+    id="liMedia"
+    class="relative flex justify-center items-center gap-1 text-md font-light transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full cursor-pointer"
+  >
+    Media
+    <i id="medAngle" class="fa-solid fa-angle-down transition-all duration-300"></i>
+  </li>
+
+  <!-- Community -->
+  <li
+    id="liCommunity"
+    class="relative flex justify-center items-center gap-1 text-md font-light transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full cursor-pointer"
+  >
+    Social
+    <i id="comAngle" class="fa-solid fa-angle-down transition-all duration-300"></i>
+  </li>
+
+  <!-- Support -->
+  <li
+    id="liSupport"
+    class="relative flex justify-center items-center gap-1 text-md font-light transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full cursor-pointer"
+  >
+    Support
+    <i id="supAngle" class="fa-solid fa-angle-down transition-all duration-300"></i>
+  </li>
+
+  <!-- Color -->
+  <li
+    id="liColor"
+    class="relative flex justify-center items-center gap-1 text-md font-light transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full cursor-pointer"
+  >
+    Color
+    <i id="colorAngle" class="fa-solid fa-angle-down transition-all duration-300"></i>
+  </li>
+
+</ul>
+
+<!-- <div class="buttons hidden xl:flex justify-center items-center gap-2"> xl:flex -->
+  <!-- <button class="hover:text-primary-hover cursor-pointer transition-all duration-300 ease-in-out" id="resetBtn">Legacy</button>
+  <button class="hover:text-primary-hover cursor-pointer transition-all duration-300 ease-in-out" id="purpleBtn">Purple</button>
+  <button class="hover:text-primary-hover cursor-pointer transition-all duration-300 ease-in-out" id="whiteBtn">White</button>
+  <button class="hover:text-primary-hover cursor-pointer transition-all duration-300 ease-in-out" id="blackBtn">Black</button>
+  <button class="hover:text-primary-hover cursor-pointer transition-all duration-300 ease-in-out" id="greenBtn">Green</button> -->
+<!-- </div> -->
+
+        <!-- DROPDOWN MENUS -->
+
+<!-- Games Menu -->
+<div
+  id="forGames"
+  class="overflow-hidden max-h-0 py-0 absolute top-20 left-0 w-full bg-bg text-text z-50 opacity-0 transition-all duration-300 ease-in-out shadow-xl/30"
+>
+  <div id="navGames" class="opacity-0 transition-all duration-300 flex justify-evenly items-center">
+    <div class="left">
+      <ul class="flex flex-col gap-5">
+        <li class="text-primary-text ml-1">GAMES</li>
+        <li><a class="text-4xl font-bold hover:text-primary-hover transition-all duration-300 ease-in-out" href="/src/allGames.html">All Games</a></li>
+        <li><a class="text-4xl font-bold hover:text-primary-hover transition-all duration-300 ease-in-out" href="/src/allGames.html">Recently Added</a></li>
+      </ul>
+    </div>
+    <div class="right">
+      <ul class="flex flex-col gap-2">
+        <li class="text-primary-text">Quick Links</li>
+        <li><a class="hover:text-primary-hover transition-all duration-300 ease-in-out" href="/src/allGames.html">All Mods</a></li>
+        <li><a class="hover:text-primary-hover transition-all duration-300 ease-in-out" href="/src/contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- Mods Menu -->
+<div
+  id="forMods"
+  class="overflow-hidden max-h-0 py-0 absolute top-20 left-0 w-full bg-bg text-text z-50 opacity-0 transition-all duration-300 ease-in-out shadow-xl/30"
+>
+  <div id="navMods" class="opacity-0 transition-all duration-300 flex justify-evenly items-center">
+    <div class="left">
+      <ul class="flex flex-col gap-5">
+        <li class="text-primary-text ml-1">MODS</li>
+        <li><a class="text-4xl font-bold hover:text-primary-hover transition-all duration-300 ease-in-out" href="/src/gta.html">Grand Theft Auto</a></li>
+        <li><a class="text-4xl font-bold hover:text-primary-hover transition-all duration-300 ease-in-out" href="/src/rdr.html">Red Dead Redemption</a></li>
+        <li><a class="text-4xl font-bold hover:text-primary-hover transition-all duration-300 ease-in-out" href="/src/allGames.html">Others</a></li>
+      </ul>
+    </div>
+    <div class="right">
+      <ul class="flex flex-col gap-2">
+        <li class="text-primary-text">Quick Links</li>
+        <li><a class="hover:text-primary-hover transition-all duration-300 ease-in-out" href="/src/allGames.html">All Games</a></li>
+        <li><a class="hover:text-primary-hover transition-all duration-300 ease-in-out" href="/src/contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- Media Menu -->
+<div
+  id="forMedia"
+  class="overflow-hidden max-h-0 py-0 absolute top-20 left-0 w-full bg-bg text-text z-50 opacity-0 transition-all duration-300 ease-in-out shadow-xl/30"
+>
+  <div id="navMedia" class="opacity-0 transition-all duration-300 flex justify-evenly items-center">
+    <div class="left">
+      <ul class="flex flex-col gap-5">
+        <li class="text-primary-text ml-1">IMAGES</li>
+        <li><a class="text-4xl font-bold hover:text-primary-hover transition-all duration-300 ease-in-out" href="/src/gameimg.html">Game Image</a></li>
+        <li><a class="text-4xl font-bold hover:text-primary-hover transition-all duration-300 ease-in-out" href="/src/wallpapers.html">Wallpapers</a></li>
+      </ul>
+    </div>
+
+    <div class="middle">
+      <ul class="flex flex-col gap-5">
+        <li class="text-primary-text ml-1">VIDEOS</li>
+        <li><a class="text-4xl font-bold hover:text-primary-hover transition-all duration-300 ease-in-out" href="/src/lastest_video.html">Latest Videos</a></li>
+        <li><a class="text-4xl font-bold hover:text-primary-hover transition-all duration-300 ease-in-out" href="/src/trending_videos.html">Trending Videos</a></li>
+      </ul>
+    </div>
+
+    <div class="right">
+      <ul class="flex flex-col gap-2">
+        <li class="text-primary-text">Quick Links</li>
+        <li><a class="hover:text-primary-hover transition-all duration-300 ease-in-out" href="/src/allGames.html">All Games</a></li>
+        <li><a class="hover:text-primary-hover transition-all duration-300 ease-in-out" href="/src/allGames.html">All Mods</a></li>
+        <li><a class="hover:text-primary-hover transition-all duration-300 ease-in-out" href="/src/contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- Community Menu -->
+<div
+  id="forCommunity"
+  class="overflow-hidden max-h-0 py-0 absolute top-20 left-0 w-full bg-bg text-text z-50 opacity-0 transition-all duration-300 ease-in-out shadow-xl/30"
+>
+  <div id="navCommunity" class="opacity-0 transition-all duration-300 flex justify-evenly items-center">
+    <div class="left">
+      <ul class="flex flex-col gap-5">
+        <li class="text-primary-text ml-1">MAIN SOCIAL</li>
+        <li><a target="_blank" class="text-4xl font-bold hover:text-primary-hover transition-all duration-300 ease-in-out" href="https://www.youtube.com/@AsifMahadi">YouTube</a></li>
+        <li><a target="_blank" class="text-4xl font-bold hover:text-primary-hover transition-all duration-300 ease-in-out" href="https://discord.gg/k2M66rNXuu">Discord</a></li>
+        <li><a target="_blank" class="text-4xl font-bold hover:text-primary-hover transition-all duration-300 ease-in-out" href="https://www.instagram.com/vector_by_asif/">Instagram</a></li>
+      </ul>
+    </div>
+
+    <div class="middle">
+      <ul class="flex flex-col gap-5">
+        <li class="text-primary-text ml-1">SOCIAL</li>
+        <li><a target="_blank" class="text-4xl font-bold hover:text-primary-hover transition-all duration-300 ease-in-out" href="https://twitch.tv/asif_mahadi">Twitch</a></li>
+        <li><a target="_blank" class="text-4xl font-bold hover:text-primary-hover transition-all duration-300 ease-in-out" href="https://vt.tiktok.com/ZSCk8BJvp/">TikTok</a></li>
+      </ul>
+    </div>
+
+    <div class="right">
+      <ul class="flex flex-col gap-2">
+        <li class="text-primary-text">Quick Links</li>
+        <li><a class="hover:text-primary-hover transition-all duration-300 ease-in-out" href="/src/allGames.html">All Games</a></li>
+        <li><a class="hover:text-primary-hover transition-all duration-300 ease-in-out" href="/src/allGames.html">All Mods</a></li>
+        <li><a class="hover:text-primary-hover transition-all duration-300 ease-in-out" href="/src/contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="right flex justify-start items-center gap-10 text-3xl mt-5 p-5 w-full bg-text text-bg shadow-xl/30 ">
+          <a target="_blank" href="https://discord.gg/k2M66rNXuu"
+            ><i
+              class="fa-brands fa-discord transistion-all duration-300 ease-in-out hover:scale-140 hover:text-secondary-hover"
+            ></i
+          ></a>
+          <a target="_blank" href="https://vt.tiktok.com/ZSCk8BJvp/"
+            ><i
+              class="fa-brands fa-tiktok transistion-all duration-300 ease-in-out hover:scale-140 hover:text-secondary-hover"
+            ></i
+          ></a>
+          <a target="_blank" href="https://twitch.tv/asif_mahadi"
+            ><i
+              class="fa-brands fa-twitch transistion-all duration-300 ease-in-out hover:scale-140 hover:text-secondary-hover"
+            ></i
+          ></a>
+          <a target="_blank" href="https://www.youtube.com/@AsifMahadi"
+            ><i
+              class="fa-brands fa-youtube transistion-all duration-300 ease-in-out hover:scale-140 hover:text-secondary-hover"
+            ></i
+          ></a>
+          <a target="_blank" href="https://www.instagram.com/vector_by_asif/"
+            ><i
+              class="fa-brands fa-instagram transistion-all duration-300 ease-in-out hover:scale-140 hover:text-secondary-hover"
+            ></i
+          ></a>
+        </div>
+
+</div>
+
+<!-- Support Menu -->
+<div
+  id="forSupport"
+  class="overflow-hidden max-h-0 py-0 absolute top-20 left-0 w-full bg-bg text-text z-50 opacity-0 transition-all duration-300 ease-in-out shadow-xl/30"
+>
+  <div id="navSupport" class="opacity-0 transition-all duration-300 flex justify-evenly items-center">
+    <div class="left">
+      <ul class="flex flex-col gap-5">
+        <li class="text-primary-text ml-1">SUPPORT</li>
+        <li><a class="text-4xl font-bold hover:text-primary-hover transition-all duration-300 ease-in-out" href="/src/help.html">Help</a></li>
+        <li><a class="text-4xl font-bold hover:text-primary-hover transition-all duration-300 ease-in-out" href="/src/contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="middle">
+      <ul class="flex flex-col gap-5">
+        <li class="text-primary-text ml-1">EXTRA</li>
+        <li><a class="text-4xl font-bold hover:text-primary-hover transition-all duration-300 ease-in-out" href="/src/game_Guides.html">Game Guides</a></li>
+        <li><a class="text-4xl font-bold hover:text-primary-hover transition-all duration-300 ease-in-out" href="/src/tutorial.html">Tutorial</a></li>
+      </ul>
+    </div>
+
+    <div class="right">
+      <ul class="flex flex-col gap-2">
+        <li class="text-primary-text">Quick Links</li>
+        <li><a class="hover:text-primary-hover transition-all duration-300 ease-in-out" href="/src/allGames.html">All Games</a></li>
+        <li><a class="hover:text-primary-hover transition-all duration-300 ease-in-out" href="/src/allGames.html">All Mods</a></li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+
+
+<!-- Color Menu -->
+<div
+  id="forColor"
+  class="overflow-hidden max-h-0 py-0 absolute top-20 left-0 w-full bg-bg text-text z-50 opacity-0 transition-all duration-300 ease-in-out shadow-xl/30"
+>
+  <div id="navColor" class="opacity-0 transition-all duration-300 flex justify-center items-center gap-4">
+    <div class="left">
+      <ul class="flex flex-col gap-5">
+        <li id="resetBtn" class="text-4xl cursor-pointer font-bold hover:text-primary-hover transition-all duration-300 ease-in-out"><button class="hover:text-primary-hover cursor-pointer transition-all duration-300 ease-in-out">Legacy</button></li>
+        <li id="purpleBtn" class="text-4xl cursor-pointer font-bold hover:text-primary-hover transition-all duration-300 ease-in-out px-20"><button class="hover:text-primary-hover cursor-pointer transition-all duration-300 ease-in-out"></button>Purple</button></li>
+        <li id="whiteBtn" class="text-4xl cursor-pointer font-bold hover:text-primary-hover transition-all duration-300 ease-in-out px-40"><button class="hover:text-primary-hover cursor-pointer transition-all duration-300 ease-in-out">White</button></li>
+        <li id="blackBtn" class="text-4xl cursor-pointer font-bold hover:text-primary-hover transition-all duration-300 ease-in-out px-60"><button class="hover:text-primary-hover cursor-pointer transition-all duration-300 ease-in-out">Black</button></li>
+        <li id="greenBtn" class="text-4xl cursor-pointer font-bold hover:text-primary-hover transition-all duration-300 ease-in-out px-80"><button class="hover:text-primary-hover cursor-pointer transition-all duration-300 ease-in-out">Green</button></li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+
+        </div>
+
+        <div
+          class="right hidden xl:flex justify-center items-center gap-2 relative"
+        >
+          <input
+            id="search1"
+            type="text"
+            placeholder="Search for modification"
+            class="bg-transparent sm:w-100 xl:w-80 2xl:w-100 md:60 p-2 px-12 rounded border border-text outline-0 hover:bg-input-hover transition-all duration-300 ease-in-out"
+          />
+          <i id="glass1st" class="fa-solid fa-magnifying-glass text-xl absolute left-3"></i>
+        </div>
+
+        <div class="menu flex justify-center items-center gap-3 lg:gap-5 xl:hidden">
+          <i
+            id="search"
+            class="fa-solid fa-magnifying-glass text-xl cursor-pointer transition-all duration-500 ease-in-out hover:scale-[1.2]"
+          ></i>
+
+          <i
+            id="menu"
+            class="fa-solid fa-bars text-2xl cursor-pointer transition-all duration-300 ease-in-out hover:scale-[1.2] z-20"
+          ></i>
+          <i id="cross" class="fa-solid fa-xmark absolute opacity-0 right-5 text-2xl cursor-pointer transition-all duration-300 ease-in-out hover:scale-[1.2] z-10"></i>
+        </div>
+      </div>
+
+      <div
+        id="menuItem"
+        class="menu-item mt-0 sm:mt-0 fixed z-50 xl:hidden h-screen max-h-0 bg-bg w-full overflow-hidden transition-all duration-500 ease-in-out"
+      >  <!-- max-h-0 mt-0 sm:mt-19 -->
+        <ul
+          class="bg-bg text-text text-lg flex flex-col justify-center items-center">
+
+          <a href="#" id="gameDetails" class="group border-b-2 border-secondary-border w-full flex justify-center items-center h-15 duration-300 ease-in-out hover:text-primary-hover">
+            <li class="flex w-full justify-between items-center mx-10">
+              Games
+              <i class="fa-solid fa-angle-right opacity-0 -translate-x-2 transition-all duration-300 group-hover:opacity-100 group-hover:translate-x-0"></i>
+            </li>
+          </a>
+
+          <a class="group border-b-2 border-secondary-border w-full flex justify-center items-center h-15 duration-300 ease-in-out hover:text-primary-hover"
+            id="modsDetails"
+            href="#"
+            ><li class="flex w-full justify-between items-center mx-10">Mods <i class="fa-solid fa-angle-right opacity-0 -translate-x-2 transition-all duration-300 group-hover:opacity-100 group-hover:translate-x-0"></i></li>
+          </a>
+
+          <!-- <a class="group border-b-2 border-secondary-border w-full flex justify-center items-center h-15 duration-300 ease-in-out hover:text-primary-hover"
+            id="collectionsDetails"
+            href="#"
+            ><li class="flex w-full justify-between items-center mx-10">Collections <i class="fa-solid fa-angle-right opacity-0 -translate-x-2 transition-all duration-300 group-hover:opacity-100 group-hover:translate-x-0"></i></li>
+          </a> -->
+
+          <a class="group border-b-2 border-secondary-border w-full flex justify-center items-center h-15 duration-300 ease-in-out hover:text-primary-hover"
+            id="mediaDetails"
+            href="#"
+            ><li class="flex w-full justify-between items-center mx-10">Media <i class="fa-solid fa-angle-right opacity-0 -translate-x-2 transition-all duration-300 group-hover:opacity-100 group-hover:translate-x-0"></i></li>
+          </a>
+
+          <a class="group border-b-2 border-secondary-border w-full flex justify-center items-center h-15 duration-300 ease-in-out hover:text-primary-hover"
+            id="communityDetails"
+            href="#"
+            ><li class="flex w-full justify-between items-center mx-10">Social <i class="fa-solid fa-angle-right opacity-0 -translate-x-2 transition-all duration-300 group-hover:opacity-100 group-hover:translate-x-0"></i></li>
+          </a>
+
+          <a class="group border-b-2 border-secondary-border w-full flex justify-center items-center h-15 duration-300 ease-in-out hover:text-primary-hover"
+            id="supportDetails"
+            href="#"
+            ><li class="flex w-full justify-between items-center mx-10">Support <i class="fa-solid fa-angle-right opacity-0 -translate-x-2 transition-all duration-300 group-hover:opacity-100 group-hover:translate-x-0"></i></li>
+          </a>
+
+          <a class="group border-b-2 border-secondary-border w-full flex justify-center items-center h-15 duration-300 ease-in-out hover:text-primary-hover"
+            id="colorDetails"
+            href="#"
+            ><li class="flex w-full justify-between items-center mx-10">Color <i class="fa-solid fa-angle-right opacity-0 -translate-x-2 transition-all duration-300 group-hover:opacity-100 group-hover:translate-x-0"></i></li>
+          </a>
+
+        </ul>
+      </div>
+
+      <!-- Menu button Details -->
+
+      <!-- for Game Details -->
+      <div id="GameDetailsAll" class="menuDetails -mt-15 sm:-mt-20 fixed z-50 xl:hidden max-w-0 h-screen bg-bg w-full overflow-hidden transition-all duration-500 ease-in-out">
+
+        <div class="backNav w-full flex justify-end items-center px-5 py-5 text-2xl">
+          <i id="backDetails1" class="fa-solid fa-angle-left hover:scale-110 transition-all duration-500 ease-in-out"></i>
+          <!-- <i id="closeDetails" class="fa-solid fa-xmark hover:scale-110 transition-all duration-500 ease-in-out"></i> -->
+        </div>
+
+        <ul id="gameDetailsItem" class="flex flex-col opacity-0 transition-all duration-300 ease-in-out">
+          <li class="border-y-2 text-sm text-primary-text px-6 py-2 border-secondary-border">GAMES</li>
+          <a href="/src/allGames.html" class="border-b-2 px-6 py-4 border-secondary-border text-xl font-bold hover:text-primary-hover transition-all duration-300 ease-in-out"><li>All Games</li>
+          </a>
+          <a href="/src/allGames.html" class="border-b-2 px-6 py-4 border-secondary-border text-xl font-bold hover:text-primary-hover transition-all duration-300 ease-in-out"><li>Recently Added</li></a>
+        </ul>
+      </div>
+
+      <!-- for Mods Details -->
+      <div id="ModDetailsAll" class="menuDetails -mt-15 sm:-mt-20 fixed z-50 xl:hidden max-w-0 h-screen bg-bg w-full overflow-hidden transition-all duration-500 ease-in-out">
+
+        <div class="backNav w-full flex justify-end items-center px-5 py-5 text-2xl">
+          <i id="backDetails2" class="fa-solid fa-angle-left hover:scale-110 transition-all duration-500 ease-in-out"></i>
+          <!-- <i id="closeDetails" class="fa-solid fa-xmark hover:scale-110 transition-all duration-500 ease-in-out"></i> -->
+        </div>
+
+        <ul id="modDetailsItem" class="flex flex-col opacity-0 transition-all duration-300 ease-in-out">
+          <li class="border-y-2 text-sm text-primary-text px-6 py-2 border-secondary-border">MODS</li>
+          <a href="/src/gta.html" class="border-b-2 px-6 py-4 border-secondary-border text-xl font-bold hover:text-primary-hover transition-all duration-300 ease-in-out"><li>Grand Theft Auto</li>
+          </a>
+          <a href="/src/rdr.html" class="border-b-2 px-6 py-4 border-secondary-border text-xl font-bold hover:text-primary-hover transition-all duration-300 ease-in-out"><li>Red Dead Redemption</li></a>
+
+          <a href="/src/allGames.html" class="border-b-2 px-6 py-4 border-secondary-border text-xl font-bold hover:text-primary-hover transition-all duration-300 ease-in-out"><li>Others</li></a>
+        </ul>
+      </div>
+
+
+      <!-- for Collections Details -->
+      <!-- <i id="closeDetails" class="fa-solid fa-xmark hover:scale-110 transition-all duration-500 ease-in-out"></i> -->
+      <!-- <div id="CollectionsDetailsAll" class="menuDetails fixed z-50 xl:hidden max-w-0 h-screen bg-bg w-full overflow-hidden transition-all duration-500 ease-in-out">
+
+        <div class="backNav w-full flex justify-end items-center px-5 py-5 text-2xl">
+          <i id="backDetails3" class="fa-solid fa-angle-left hover:scale-110 transition-all duration-500 ease-in-out"></i>
+          
+        </div>
+
+        <ul id="collectionsDetailsItem" class="flex flex-col opacity-0 transition-all duration-300 ease-in-out">
+          <li class="border-y-2 text-sm text-primary-text px-6 py-2 border-secondary-border">COLLECTIONS</li>
+          <a href="#" class="border-b-2 px-6 py-4 border-secondary-border text-xl font-bold hover:text-primary-hover transition-all duration-300 ease-in-out"><li>All Collections</li>
+          </a>
+          <a href="#" class="border-b-2 px-6 py-4 border-secondary-border text-xl font-bold hover:text-primary-hover transition-all duration-300 ease-in-out"><li>Recently Added</li></a>
+
+          <a href="#" class="border-b-2 px-6 py-4 border-secondary-border text-xl font-bold hover:text-primary-hover transition-all duration-300 ease-in-out"><li>Highest Rated</li></a>
+        </ul>
+      </div> -->
+
+
+      <!-- for Media Details -->
+      <div id="MediaDetailsAll" class="menuDetails -mt-15 sm:-mt-20 fixed z-50 xl:hidden max-w-0 h-screen bg-bg w-full overflow-hidden transition-all duration-500 ease-in-out">
+
+        <div class="backNav w-full flex justify-end items-center px-5 py-5 text-2xl">
+          <i id="backDetails4" class="fa-solid fa-angle-left hover:scale-110 transition-all duration-500 ease-in-out"></i>
+          <!-- <i id="closeDetails" class="fa-solid fa-xmark hover:scale-110 transition-all duration-500 ease-in-out"></i> -->
+        </div>
+
+        <ul id="mediaDetailsItem" class="flex flex-col opacity-0 transition-all duration-300 ease-in-out">
+          <li class="border-y-2 text-sm text-primary-text px-6 py-2 border-secondary-border">IMAGES</li>
+          <a href="/src/gameimg.html" class="border-b-2 px-6 py-4 border-secondary-border text-xl font-bold hover:text-primary-hover transition-all duration-300 ease-in-out"><li>Game Image</li>
+          </a>
+          <a href="/src/wallpapers.html" class="border-b-2 px-6 py-4 border-secondary-border text-xl font-bold hover:text-primary-hover transition-all duration-300 ease-in-out"><li>Wallpapers</li></a>
+
+
+          <li class="border-b-2 text-sm text-primary-text px-6 py-2 border-secondary-border">VIDEOS</li>
+          <a href="/src/lastest_video.html" class="border-b-2 px-6 py-4 border-secondary-border text-xl font-bold hover:text-primary-hover transition-all duration-300 ease-in-out"><li>Latest Videos</li>
+          </a>
+          <a href="/src/trending_videos.html" class="border-b-2 px-6 py-4 border-secondary-border text-xl font-bold hover:text-primary-hover transition-all duration-300 ease-in-out"><li>Trending Videos</li></a>
+
+        </ul>
+      </div>
+
+      <!-- for Social Details -->
+      <div id="CommunityDetailsAll" class="menuDetails -mt-15 sm:-mt-20 fixed z-50 xl:hidden max-w-0 h-screen bg-bg w-full overflow-hidden transition-all duration-500 ease-in-out">
+
+        <div class="backNav w-full flex justify-end items-center px-5 py-5 text-2xl">
+          <i id="backDetails5" class="fa-solid fa-angle-left hover:scale-110 transition-all duration-500 ease-in-out"></i>
+          <!-- <i id="closeDetails" class="fa-solid fa-xmark hover:scale-110 transition-all duration-500 ease-in-out"></i> -->
+        </div>
+
+        <ul id="communityDetailsItem" class="flex flex-col opacity-0 transition-all duration-300 ease-in-out">
+          <li class="border-y-2 text-sm text-primary-text px-6 py-2 border-secondary-border">MAIN SOCIAL</li>
+          <a href="https://www.youtube.com/@AsifMahadi" class="border-b-2 px-6 py-4 border-secondary-border text-xl font-bold hover:text-primary-hover transition-all duration-300 ease-in-out"><li>YouTube</li>
+          </a>
+          <a href="https://discord.gg/k2M66rNXuu" class="border-b-2 px-6 py-4 border-secondary-border text-xl font-bold hover:text-primary-hover transition-all duration-300 ease-in-out"><li>Discord</li></a>
+
+          <a href="https://www.instagram.com/vector_by_asif/" class="border-b-2 px-6 py-4 border-secondary-border text-xl font-bold hover:text-primary-hover transition-all duration-300 ease-in-out"><li>Instagram</li></a>
+
+
+          <li class="border-b-2 text-sm text-primary-text px-6 py-2 border-secondary-border">SOCIAL</li>
+          <a href="https://twitch.tv/asif_mahadi" class="border-b-2 px-6 py-4 border-secondary-border text-xl font-bold hover:text-primary-hover transition-all duration-300 ease-in-out"><li>Twitch</li>
+          </a>
+          <a href="https://vt.tiktok.com/ZSCk8BJvp/" class="border-b-2 px-6 py-4 border-secondary-border text-xl font-bold hover:text-primary-hover transition-all duration-300 ease-in-out"><li>TikTok</li></a>
+        </ul>
+      </div>
+
+      <!-- for Support Details -->
+      <div id="SupportDetailsAll" class="menuDetails -mt-15 sm:-mt-20 fixed z-50 xl:hidden max-w-0 h-screen bg-bg w-full overflow-hidden transition-all duration-500 ease-in-out">
+
+        <div class="backNav w-full flex justify-end items-center px-5 py-5 text-2xl">
+          <i id="backDetails6" class="fa-solid fa-angle-left hover:scale-110 transition-all duration-500 ease-in-out"></i>
+          <!-- <i id="closeDetails" class="fa-solid fa-xmark hover:scale-110 transition-all duration-500 ease-in-out"></i> -->
+        </div>
+
+        <ul id="supportDetailsItem" class="flex flex-col opacity-0 transition-all duration-300 ease-in-out">
+          <li class="border-y-2 text-sm text-primary-text px-6 py-2 border-secondary-border">SUPPORT</li>
+          <a href="/src/help.html" class="border-b-2 px-6 py-4 border-secondary-border text-xl font-bold hover:text-primary-hover transition-all duration-300 ease-in-out"><li>Help</li>
+          </a>
+          <a href="/src/contact.html" class="border-b-2 px-6 py-4 border-secondary-border text-xl font-bold hover:text-primary-hover transition-all duration-300 ease-in-out"><li>Contact</li></a>
+
+          <li class="border-b-2 text-sm text-primary-text px-6 py-2 border-secondary-border">EXTRA</li>
+          <a href="/src/game_Guides.html" class="border-b-2 px-6 py-4 border-secondary-border text-xl font-bold hover:text-primary-hover transition-all duration-300 ease-in-out"><li>Game Guides</li>
+          </a>
+
+          <a href="/src/tutorial.html" class="border-b-2 px-6 py-4 border-secondary-border text-xl font-bold hover:text-primary-hover transition-all duration-300 ease-in-out"><li>Tutorial</li></a>
+
+        </ul>
+      </div>
+
+      <!-- for Color Details -->
+      <div id="ColorDetailsAll" class="menuDetails -mt-15 sm:-mt-20 fixed z-50 xl:hidden max-w-0 h-screen bg-bg w-full overflow-hidden transition-all duration-500 ease-in-out"> <!--max-w-0-->
+
+        <div class="backNav w-full flex justify-end items-center px-5 py-5 text-2xl">
+          <i id="backDetails7" class="fa-solid fa-angle-left hover:scale-110 transition-all duration-500 ease-in-out"></i>
+          <!-- <i id="closeDetails" class="fa-solid fa-xmark hover:scale-110 transition-all duration-500 ease-in-out"></i> -->
+        </div>
+
+        <ul id="colorDetailsItem" class="flex flex-col w-full opacity-0 transition-all duration-300 ease-in-out">
+          <button id="rootBTN" class="border-b-2 px-8 py-4 text-left border-secondary-border cursor-pointer text-xl font-bold hover:text-primary-hover transition-all duration-300 ease-in-out">Legacy
+          </button>
+
+          <button id="purpleBTN" class="border-b-2 px-8 py-4 text-left border-secondary-border cursor-pointer text-xl font-bold hover:text-primary-hover transition-all duration-300 ease-in-out">Purple
+          </button>
+
+
+          <button id="whiteBTN" class="border-b-2 px-8 py-4 text-left border-secondary-border cursor-pointer text-xl font-bold hover:text-primary-hover transition-all duration-300 ease-in-out">White
+          </button>
+
+
+          <button id="blackBTN" class="border-b-2 px-8 py-4 text-left border-secondary-border cursor-pointer text-xl font-bold hover:text-primary-hover transition-all duration-300 ease-in-out">Black
+          </button>
+
+
+          <button id="greenBTN" class="border-b-2 px-8 py-4 text-left border-secondary-border cursor-pointer text-xl font-bold hover:text-primary-hover transition-all duration-300 ease-in-out">Green
+          </button>
+          </a>
+        </ul>
+      </div>
+
+
+
+
+
+      <div id="searchAll" class="searchAll w-full h-full bg-bg z-60 fixed top-0 left-0 transition-all duration-500 ease-in-out text-text max-h-0"> <!--max-h-0-->
+        <!-- lg:hidden -->
+
+        <div id="navAll"
+          class="navAll transition-all duration-500 ease-in-out hidden"> <!--hidden-->
+          <!-- -->
+          <div class="nav2">
+            <div
+              class="firstItem bg-bg flex justify-between items-center p-5"
+            >
+              <div class="navleft">
+                <i
+                  id="search"
+                  class="fa-solid fa-magnifying-glass text-md cursor-pointer transition-all duration-500 ease-in-out text-text absolute top-9 left-8"
+                ></i>
+                <input
+                  id="input1"
+                  class="bg-transparent text-text w-[95%] sm:w-150 lg:w-200 xl:w-250 h-12 rounded-md px-10 py-5 text-md sm:text-xl leading-10 placeholder:leading-10 border border-text focus:ring-2 focus:ring-primary-hover focus:border-primary-hover hover:bg-input-hover transition-all duration-300"
+                  placeholder="Search mods, games etc."
+                  type="text" autocomplete="off"
+                />
+              </div>
+              <div class="navright text-text text-xl">
+                <button
+                  id="closeAll"
+                  class="border-none bg-transparent cursor-pointer hover:text-primary-hover transition-all duration-300"
+                >
+                  Close
+                </button>
+              </div>
+            </div>
+
+            <div
+              class="navOpt bg-bg overflow-x-scroll primary-textspace-nowrap scrollbar-hide px-2 border-b"
+            >
+              <ul class="flex gap-3 items-center px-4 w-max mb-4 list-none">
+                <li>
+                  <a href="/src/allGames.html"><button
+                    class="h-10 w-20 border-2 border-text rounded-full cursor-pointer hover:border-primary-text hover:bg-opacity-bg transition-all duration-200 ease-in-out"
+                  >
+                    All
+                  </button></a>
+                </li>
+                <li>
+                  <a href="/src/allGames.html"><button
+                    class="h-10 w-20 border-2 border-text rounded-full cursor-pointer hover:border-primary-text hover:bg-opacity-bg transition-all duration-200 ease-in-out"
+                  >
+                    Games
+                  </button></a>
+                </li>
+                <li>
+                  <a href="/src/allGames.html"><button
+                    class="h-10 w-20 border-2 border-text rounded-full cursor-pointer hover:border-primary-text hover:bg-opacity-bg transition-all duration-200 ease-in-out"
+                  >
+                    Mods
+                  </button></a>
+                </li>
+                <li>
+                  <a href="/src/wallpapers.html"><button
+                    class="h-10 w-20 border-2 border-text rounded-full cursor-pointer hover:border-primary-text hover:bg-opacity-bg transition-all duration-200 ease-in-out"
+                  >
+                    Image
+                  </button></a>
+                </li>
+                <li>
+                  <a href="/src/lastest_video.html"><button
+                    class="h-10 w-20 border-2 border-text rounded-full cursor-pointer hover:border-primary-text hover:bg-opacity-bg transition-all duration-200 ease-in-out"
+                  >
+                    Videos
+                  </button></a>
+                </li>
+                <li>
+                  <a href="/src/contact.html"><button
+                    class="h-10 w-20 border-2 border-text rounded-full cursor-pointer hover:border-primary-text hover:bg-opacity-bg transition-all duration-200 ease-in-out"
+                  >
+                    Contact
+                  </button></a>
+                </li>
+              </ul>
+            </div>
+
+            <!-- populare games list -->
+            <div id="list" class="list"> <!--hidden-->
+              <h1 class="p-2 pt-4 px-4 font-bold">Popular Games</h1>
+              <ul class="flex flex-col gap-1 px-2">
+                <div
+                  class="cursor-pointer list flex items-center hover:bg-opacity-bg px-2 py-2 rounded transition-all duration-200 ease-in-out gap-2"
+                >
+                  <img
+                    src="/src/Images/gtav.png"
+                    class="h-5 w-5"
+                    alt="gta img"
+                  />
+                  <a href="/src/gta.html"><li>Grand Theft Auto V</li></a>
+                </div>
+                <div
+                  class="cursor-pointer list flex items-center hover:bg-opacity-bg px-2 py-2 rounded transition-all duration-200 ease-in-out gap-2"
+                >
+                  <img
+                    src="/src/Images/gtasa.png"
+                    class="h-5 w-5"
+                    alt="gta sa img"
+                  />
+                  <a href="/src/gtasa.html"><li>Grand Theft Auto SA</li></a>
+                </div>
+                <div
+                  class="cursor-pointer list flex items-center hover:bg-opacity-bg px-2 py-2 rounded transition-all duration-200 ease-in-out gap-2"
+                >
+                  <img
+                    src="/src/Images/gtavc.png"
+                    class="h-5 w-5"
+                    alt="gta vs img"
+                  />
+                  <a href="/src/gts_vice_city.html"><li>GTA Vice City</li></a>
+                </div>
+                <div
+                  class="cursor-pointer list flex items-center hover:bg-opacity-bg px-2 py-2 rounded transition-all duration-200 ease-in-out gap-2"
+                >
+                  <img
+                    src="/src/Images/rdr.png"
+                    class="h-5 w-5"
+                    alt="rdr img"
+                  />
+                  <a href="/src/rdr.html"><li>Red Dead Redemption</li></a>
+                </div>
+                <div
+                  class="cursor-pointer list flex items-center hover:bg-opacity-bg px-2 py-2 rounded transition-all duration-200 ease-in-out gap-2"
+                >
+                  <img
+                    src="/src/Images/rdr2.png"
+                    class="h-5 w-5"
+                    alt="rdr2 img"
+                  />
+                  <a href="/src/rdr2.html"><li>Red Dead Redemption II</li></a>
+                </div>
+                <div
+                  class="cursor-pointer list flex items-center hover:bg-opacity-bg px-2 py-2 rounded transition-all duration-200 ease-in-out gap-2"
+                >
+                  <img
+                    src="/src/Images/Meccha.png"
+                    class="h-5 w-5"
+                    alt="Meccha img"
+                  />
+                  <a href="/src/meccha.html"><li>Meccha Chameleon</li></a>
+                </div>
+                <div
+                  class="cursor-pointer list flex items-center hover:bg-opacity-bg px-2 py-2 rounded transition-all duration-200 ease-in-out gap-2"
+                >
+                  <img
+                    src="/src/Images/nfsheat.png"
+                    class="h-5 w-5"
+                    alt="nfsheat img"
+                  />
+                  <a href="/src/nfsheat.html"><li>Need For Speed Heat</li></a>
+                </div>
+                <div
+                  class="cursor-pointer list flex items-center hover:bg-opacity-bg px-2 py-2 rounded transition-all duration-200 ease-in-out gap-2"
+                >
+                  <img
+                    src="/src/Images/minecraft.png"
+                    class="h-5 w-5"
+                    alt="minecraft img"
+                  />
+                  <a href="/src/minecraft.html"><li>Minecraft</li></a>
+                </div>
+                <div
+                  class="cursor-pointer list flex items-center hover:bg-opacity-bg px-2 py-4 rounded transition-all duration-200 ease-in-out gap-2 font-bold"
+                >
+                  <h1><li>Softwares & Knowledge</li></h1>
+                </div>
+                <div
+                  class="cursor-pointer list flex items-center hover:bg-opacity-bg px-2 py-2 rounded transition-all duration-200 ease-in-out gap-2"
+                >
+                  <img
+                    src="/src/Images/software.png"
+                    class="h-5 w-5"
+                    alt="software img"
+                  />
+                  <a href="/src/software.html"><li>Software All</li></a>
+                </div>
+                <div
+                  class="cursor-pointer list    sm:flex     items-center hover:bg-opacity-bg px-2 py-2 rounded transition-all duration-200 ease-in-out gap-2      hidden"
+                >
+                  <img
+                    src="/src/Images/knowledge.png"
+                    class="h-5 w-5 invert-100"
+                    alt="Knowledge img"
+                  />
+                  <a href="/src/deep_knowledge.html"><li>Deep Knowledge</li></a>
+                </div>
+              </ul>
+            </div>
+
+            
+            <div id="resultBox" class="result-box bg-bg "> <!--hidden-->
+              <ul class="flex flex-col gap-1 px-2 pt-2">
+                <div class="list flex items-center px-2 py-2 rounded transition-all duration-200 ease-in-out gap-2">
+                  <ul id="result1"></ul>
+                </div>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="hero" class="hero mt-15 sm:mt-20 flex flex-col justify-center items-center w-full px-3 sm:px-5 md:w-[90%] lg:w-[95%] xl:w-[85%] 2xl:w-[68%] m-auto overflow-hidden"> <!-- xl:w-[68%] -->
+
+      <div class="heading flex flex-col xl:flex-row gap-5 xl:gap-15 justify-center items-center mt-10 mb-10 xl:mb-25 xl:mt-20">
+        <div class="left">
+          <div class="relative inline-block">
+
+              <!-- Main Image -->
+              <img class="xl:max-w-125" src="/src/Images/RDR2-intro.png" alt="RDR2">
+
+              <!-- Image 2 -->
+              <img
+                  src="/src/Images/RDR2-3-[Converted].png"
+                  class="absolute w-[15%] xl:w-[15%] left-[42%] top-[55%]"
+                  alt=""
+              >
+
+              <!-- Image 3 -->
+              <img
+                  src="/src/Images/gunsmoke.png"
+                  class="absolute -scale-x-100 w-[18%] right-[-17%] top-[-6%] hidden xl:block"
+                  alt=""
+              >
+
+          </div>
+        </div>
+
+        <div class="right">
+          <iframe class="w-85 h-45 md:w-150 md:h-86 lg:w-160 xl:w-120 xl:h-69 border-4 rounded-lg m-auto" src="https://www.youtube.com/embed/0dBuSRo96uU?si=XYI3cdnlOqdGubIv" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+      </div>
+
+      <div class="pagedetailsAll">
+
+        <div class="title">
+          <h1 class="text-text text-2xl sm:text-4xl md:text-5xl lg:text-[55px] xl:text-[55px] font-bold text-center"><span class="text-[#FE3900] text-[28px] sm:text-4xl md:text-5xl lg:text-[55px] xl:text-[55px]">Red Death Redemption 2</span> Trainer Mod By <br class="hidden 2xl:block"> Asif Mahadi</h1>
+
+          <h2 class="text-text text-xl sm:text-2xl md:text-3xl text-center mt-5 sm:mt-8 mb-3 sm:mb-8 font-semibold">❤️ Hey Beautiful People ❤️,</h2>
+
+          <p class="text-text leading-8 text-center sm:mb-5 sm:text-xl md:text-2xl xl:w-200 xl:m-auto">Welcome to my DarkPlanet. You Can Find Out the Best Tips And the trick of Pc Games, Android Games, Pc Software, and Other Online Tricks on my Website</p>
+        </div>
+
+        <div class="modDetails">
+          <img class="border-2 border-white rounded-sm mb-10 mt-5 m-auto lg:w-225" src="/src/rdr2-image/Red Dead Redemption 2 2024.12.18 - 18.31.03.02.00_03_40_04.Still004.jpg" alt="rdr2-thumbnail">
+
+          <img class="border-2 border-white rounded-sm mb-5 mt-5 m-auto lg:w-225" src="/src/rdr2-image/Screenshot 2024-12-18 155012.png" alt="rdr2-1ss">
+
+          <h2 class="text-text text-md text-center sm:mt-8 sm:mb-8 sm:text-xl md:text-2xl md:mb-10 lg:w-250 lg:m-auto">How To Install <span class="font-bold text-text">MOD Menu Trainer</span> In <span class="font-bold text-text">RDR 2 Windows Version</span> || By Asif Mahadi</h2>
+
+          <img class="border-2 border-white rounded-sm mb-5 mt-5 m-auto lg:w-225" src="/src/rdr2-image/Screenshot 2024-12-18 155043.png" alt="rdr2-1ss">
+
+          <h2 class="text-text text-md text-center sm:mt-8 sm:mb-8 sm:text-xl md:text-2xl md:mb-10 lg:w-250 lg:m-auto">You can Change or Modify any <span class="font-bold text-text">Player stats</span> like honor, cash, Bounty, etc. </h2>
+
+          <img class="border-2 border-white rounded-sm mb-5 mt-5 m-auto lg:w-225" src="/src/rdr2-image/Screenshot 2024-12-18 160049.png" alt="rdr2-1ss">
+
+          <h2 class="text-text text-md text-center sm:mt-8 sm:mb-8 sm:text-xl md:text-2xl md:mb-10">Easily accessible, you can control it using the <span class="font-bold text-text">Arrow keys, Numpad,</span> or a <span class="font-bold text-text">Gamepad</span> </h2>
+
+          <img class="border-2 border-white rounded-sm mb-15 mt-5 m-auto lg:w-225" src="/src/rdr2-image/Screenshot 2024-12-18 160431.png" alt="rdr2-1ss">
+
+          <h2 class="text-text text-2xl sm:text-3xl md:text-4xl text-center font-bold mb-5"> Installation </h2>
+
+          <h2 class="text-text text-xl sm:text-2xl md:text-3xl text-center font-bold"> 1. Download the File From down below: </h2>
+
+          <h2 class="text-text text-md text-center sm:text-xl md:text-2xl md:mt-5 md:mb-10">Go to the downside of the page to get the download link👇👇</h2>
+
+          <img class="border-2 border-white rounded-sm mb-10 mt-5 m-auto lg:w-225" src="/src/rdr2-image/Screenshot 2024-12-18 164542.png" alt="rdr2-1ss">
+
+          <h2 class="text-text text-xl sm:text-2xl md:text-3xl text-center font-bold"> 2. Extract the Zip File Which you downloaded: </h2>
+
+          <h2 class="text-text text-md text-center sm:text-xl md:mt-5 md:mb-10 md:text-2xl">You can find passcode from youtube tutorial❤️</h2>
+          
+          <img class="border-2 border-white rounded-sm mb-10 mt-5 m-auto lg:w-225" src="/src/rdr2-image/Screenshot 2024-12-18 164642.png" alt="rdr2-1ss">
+          
+          <h2 class="text-text text-md text-center sm:mt-8 md:mt-10 sm:mb-8 md:mb-10 sm:text-xl md:text-2xl lg:w-240 lg:m-auto "><span class="text-text font-bold">3.</span>  Now You can see <span class="text-text font-bold">two files</span> in front of you. If you have an <span class="text-text font-bold">older version</span> of Red Dead Redemption 2 (such as a <span class="text-text font-bold">cracked version</span> ), then <span class="text-text font-bold">choose the older files</span> . However, if you have the <span class="text-text font-bold">newer version</span> of the game, <span class="text-text font-bold">select the newer files.</span> </h2>
+          
+          <img class="border-2 border-white rounded-sm mb-10 mt-5 m-auto lg:w-225" src="/src/rdr2-image/Screenshot 2024-12-18 164816.png" alt="rdr2-1ss">
+          
+          <h2 class="text-text text-md text-center sm:mt-8 md:mt-10 sm:mb-8 md:mb-10 sm:text-xl md:text-2xl"><span class="text-text font-bold">4.</span> Now Copy These files and paste them into the RDR 2 dictionary</h2>
+          
+          <img class="border-2 border-white rounded-sm mb-10 mt-5 m-auto lg:w-225" src="/src/rdr2-image/Screenshot 2024-12-18 170636.png" alt="rdr2-1ss">
+          
+          <img class="border-2 border-white rounded-sm mb-10 mt-5 m-auto lg:w-225" src="/src/rdr2-image/Screenshot 2024-12-18 170931.png" alt="rdr2-1ss">
+          
+          <img class="border-2 border-white rounded-sm mb-10 mt-5 m-auto lg:w-225" src="/src/rdr2-image/Screenshot 2024-12-18 171004.png" alt="rdr2-1ss">
+          
+          <h2 class="text-green-600 text-md text-center sm:mt-8 md:mt-10 sm:mb-8 md:mb-10 sm:text-xl md:text-2xl lg:w-230 lg:m-auto"><span class="font-bold text-xl sm:text-2xl md:text-3xl ">Note:</span> If you encounter a "Fatal Error," please change your version. For example, if you see an error in the newer version, choose the older version. If nothing works, please comment on my video, and I'll provide mods for your version.</h2>
+          
+          <img class="border-2 border-white rounded-sm mb-10 mt-5 m-auto lg:w-225" src="/src/rdr2-image/Screenshot 2024-12-21 152938.png" alt="rdr2-1ss">
+          
+          <h2 class="text-text text-xl text-center font-bold mb-5 sm:mt-8 md:mt-10 sm:mb-8 md:mb-10 sm:text-2xl md:text-3xl lg:w-230 lg:m-auto">A large number of mods are included in this trainer. Install it and enjoy! Don't forget to subscribe; it would mean a lot to me.❤️</h2>
+          
+          <h2 class="text-text text-xl sm:text-2xl md:text-3xl text-center font-bold mb-8">Download From Here👇</h2>
+
+          <h2 class="text-text text-2xl sm:text-3xl md:text-4xl text-center font-bold md:mt-10 md:mb-8">MediaFire Link: </h2>
+          
+          <a href="https://www.mediafire.com/file/qp2x4lo7xmc4d3f/RDR2_Trainer_For_Old_%2526_New_Verison_By_Asif_Mahadi_.zip/file">
+            <button class="flex text-text text-sm justify-center items-center m-auto font-bold mt-5 bg-secondary-hover hover:bg-primary-hover p-3 sm:p-5 md:p-8 sm:text-lg md:text-2xl rounded-md transition-all ease-in-out duration-300">Click Here To Download</button>
+          </a>
+          
+          <h2 class="text-text text-2xl sm:text-3xl md:text-4xl text-center font-bold mt-5 md:mt-10 md:mb-8">Google Drive link: </h2>
+          
+          <a href="https://drive.google.com/file/d/1ffanDmUw8epcqFDuvbW6T-vwE-gA6aoH/view?usp=sharing">
+            <button class="flex text-text text-sm justify-center items-center m-auto font-bold mt-5 bg-secondary-hover hover:bg-primary-hover p-3 sm:p-5 md:p-8 sm:text-lg md:text-2xl rounded-md transition-all ease-in-out duration-300">Click Here To Download</button>
+          </a>
+
+          <h2 class="text-text text-xl sm:text-2xl md:text-3xl text-center font-bold mt-10 sm:mb-10">You can Enjoy it Now. Subscribe on youtube For More </h2>
+
+          <a href="https://www.youtube.com/asifmahadi"><img class="border-2 rounded-sm mb-10 mt-5 w-80 sm:w-100 md:w-110 m-auto grayscale-100 hover:grayscale-0 transition-all ease-in-out duration-300 " src="/src/rdr2-image/pngegg.png" alt="subscribe"></a>
+
+        </div>
+        
+      </div>
+
+    </div>
+
+    <footer class="relative w-full max-h-max bg-bg text-text pb-5 border-t z-20 mt-10">
+      <div
+        class="fullscreenfooter hidden md:flex justify-between mt-8 sm:w-[90%] md:w-[95%] lg:w-[85%] xl:w-[85%] 2xl:w-[68%] m-auto"
+      >
+        <div class="first">
+          <h2 class="font-bold text-[18px] text-primary-hover mb-3">ASIF MODS</h2>
+          <ul class="flex flex-col gap-2">
+            <li>
+              <a
+                href="/src/gameimg.html"
+                class="relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full md:text-[14px] lg:text-[16px]"
+                >Game Image</a
+              >
+            </li>
+            <li>
+              <a
+                href="/src/wallpapers.html"
+                class="relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full md:text-[14px] lg:text-[16px]"
+                >Wallpapers</a
+              >
+            </li>
+            <li>
+              <a
+                href="/src/lastest_video.html"
+                class="relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full md:text-[14px] lg:text-[16px]"
+                >Latest Videos</a
+              >
+            </li>
+            <li>
+              <a
+                href="/src/aboutus.html"
+                class="relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full md:text-[14px] lg:text-[16px]"
+                >About us</a
+              >
+            </li>
+          </ul>
+        </div>
+
+        <div class="second">
+          <h2 class="font-bold text-[18px] text-primary-hover mb-3">DISCOVER</h2>
+          <ul class="flex flex-col gap-2">
+            <li>
+              <a
+                href="/src/allGames.html"
+                class="relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full md:text-[14px] lg:text-[16px]"
+                >All Games</a
+              >
+            </li>
+            <li>
+              <a
+                href="/src/allGames.html"
+                class="relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full md:text-[14px] lg:text-[16px]"
+                >All Mods</a
+              >
+            </li>
+            <!-- <li>
+              <a
+                href="#"
+                class="relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full md:text-[14px] lg:text-[16px]"
+                >New Mods</a
+              >
+            </li>
+            <li>
+              <a
+                href="#"
+                class="relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full md:text-[14px] lg:text-[16px]"
+                >Popular Mods</a
+              >
+            </li>
+            <li>
+              <a
+                href="#"
+                class="relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full md:text-[14px] lg:text-[16px]"
+                >Trending Mods</a
+              >
+            </li>
+            <li>
+              <a
+                href="#"
+                class="relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full md:text-[14px] lg:text-[16px]"
+                >All Collections</a
+              >
+            </li> -->
+            <li>
+              <a
+                href="/src/wallpapers.html"
+                class="relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full md:text-[14px] lg:text-[16px]"
+                >All Images</a
+              >
+            </li>
+          </ul>
+        </div>
+
+        <div class="third">
+          <h2 class="font-bold text-[18px] text-primary-hover mb-3">SUPPORT</h2>
+          <ul class="flex flex-col gap-2">
+            <li>
+              <a
+                href="/src/help.html"
+                class="relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full md:text-[14px] lg:text-[16px]"
+                >Help</a
+              >
+            </li>
+            <li>
+              <a
+                href="/src/contact.html"
+                class="relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full md:text-[14px] lg:text-[16px]"
+                >Contact</a
+              >
+            </li>
+            <li>
+              <a
+                href="/src/game_Guides.html"
+                class="relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full md:text-[14px] lg:text-[16px]"
+                >Game Guides</a
+              >
+            </li>
+            <li>
+              <a
+                href="/src/tutorial.html"
+                class="relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full md:text-[14px] lg:text-[16px]"
+                >Tutorial</a
+              >
+            </li>
+            <!-- <li>
+              <a
+                href="#"
+                class="relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full md:text-[14px] lg:text-[16px]"
+                >Report a bug</a
+              >
+            </li>
+            <li>
+              <a
+                href="#"
+                class="relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full md:text-[14px] lg:text-[16px]"
+                >Unban requests</a
+              >
+            </li>
+            <li>
+              <a
+                href="#"
+                class="relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full md:text-[14px] lg:text-[16px]"
+                >DMCA</a
+              >
+            </li>
+            <li>
+              <a
+                href="#"
+                class="relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full md:text-[14px] lg:text-[16px]"
+                >Manage Cookie</a
+              >
+            </li>
+            <li>
+              <a
+                href="#"
+                class="relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full md:text-[14px] lg:text-[16px]"
+                >Settings</a
+              >
+            </li> -->
+          </ul>
+        </div>
+
+        <div class="fourt">
+          <h2 class="font-bold text-[18px] text-primary-hover mb-3">SOCIAL</h2>
+          <ul class="flex flex-col gap-2">
+            <li>
+              <a
+                href="https://www.youtube.com/@AsifMahadi"
+                class="relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full md:text-[14px] lg:text-[16px]"
+                >YouTube</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://discord.gg/k2M66rNXuu"
+                class="relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full md:text-[14px] lg:text-[16px]"
+                >Discord</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://www.instagram.com/vector_by_asif/"
+                class="relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full md:text-[14px] lg:text-[16px]"
+                >Instagram</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://twitch.tv/asif_mahadi"
+                class="relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full md:text-[14px] lg:text-[16px]"
+                >Twitch</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://vt.tiktok.com/ZSCk8BJvp/"
+                class="relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full md:text-[14px] lg:text-[16px]"
+                >TikTok</a
+              >
+            </li>
+          </ul>
+        </div>
+
+        <div class="fifth">
+          <h2 class="font-bold text-[18px] text-primary-hover mb-3">
+            SUPPORT ASIF MODS
+          </h2>
+          <button
+            class="w-full h-5 bg-text text-black p-4 flex justify-center items-center rounded text-md mb-2 transistion-all duration-300 ease-in-out hover:bg-primary-hover"
+          >
+            Go Premium
+          </button>
+          <!-- <h2 class="font-bold text-[18px] text-primary-hover mb-1">
+            NETWORK STATS
+          </h2>
+          <div class="opt flex gap-4">
+            <div class="opt1">
+              <h3 class="font-bold text-primary-hover">Members</h3>
+              <p>74,241,142</p>
+            </div>
+            <div class="opt2">
+              <h3 class="font-bold text-primary-hover">Mods</h3>
+              <p>859,573</p>
+            </div>
+            <div class="opt2">
+              <h3 class="font-bold text-primary-hover">Kudos</h3>
+              <p>4,053,453</p>
+            </div>
+          </div> -->
+        </div>
+      </div>
+
+      <div class="footerPhone md:hidden">
+        <div class="menub">
+          <div
+            id="aMods"
+            class="title flex justify-between w-[80%] mt-5 h-10 p-4 items-center m-auto hover:text-primary-hover"
+          >
+            <h2 class="font-bold text-sm">ASIF MODS</h2>
+            <i
+              id="angle1"
+              class="fa-solid fa-angle-down transition-all duration-300 ease-in-out"
+            ></i>
+          </div>
+
+          <ul
+            id="first"
+            class="flex flex-col gap-2 w-[80%] m-auto mt-2 max-h-0 overflow-hidden opacity-0 transition-all duration-500 ease-in-out"
+          >
+            <li>
+              <a
+                href="/src/gameimg.html"
+                class="relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full"
+                >Game Image</a
+              >
+            </li>
+            <li>
+              <a
+                href="/src/wallpapers.html"
+                class="relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full"
+                >Wallpapers</a
+              >
+            </li>
+            <li>
+              <a
+                href="/src/lastest_video.html"
+                class="relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full"
+                >Latest Videos</a
+              >
+            </li>
+            <li>
+              <a
+                href="/src/aboutus.html"
+                class="relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full"
+                >About us</a
+              >
+            </li>
+          </ul>
+
+          <hr class="w-[80%] m-auto mt-2" />
+
+          <div
+            id="dMods"
+            class="title flex justify-between w-[80%] mt-5 h-10 p-4 items-center m-auto hover:text-primary-hover"
+          >
+            <h2 class="font-bold text-sm">DISCOVER</h2>
+            <i
+              id="angle2"
+              class="fa-solid fa-angle-down transition-all duration-300 ease-in-out"
+            ></i>
+          </div>
+
+          <ul
+            id="second"
+            class="flex flex-col gap-2 mt-2 w-[80%] m-auto max-h-0 overflow-hidden opacity-0 transition-all duration-500 ease-in-out"
+          >
+            <li>
+              <a
+                href="/src/allGames.html"
+                class="relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full"
+                >All Games</a
+              >
+            </li>
+            <li>
+              <a
+                href="/src/allGames.html"
+                class="relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full"
+                >All Mods</a
+              >
+            </li>
+            <li>
+              <a
+                href="/src/wallpapers.html"
+                class="relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full"
+                >All Images</a
+              >
+            </li>
+            <!-- <li>
+              <a
+                href="#"
+                class="relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full"
+                >Popular Mods</a
+              >
+            </li>
+            <li>
+              <a
+                href="#"
+                class="relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full"
+                >Trending Mods</a
+              >
+            </li>
+            <li>
+              <a
+                href="#"
+                class="relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full"
+                >All Collections</a
+              >
+            </li>
+            <li>
+              <a
+                href="#"
+                class="relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full"
+                >All Images</a
+              >
+            </li> -->
+          </ul>
+
+          <hr class="w-[80%] m-auto mt-2" />
+
+          <div
+            id="sMods"
+            class="title flex justify-between w-[80%] mt-5 h-10 p-4 items-center m-auto hover:text-primary-hover"
+          >
+            <h2 class="font-bold text-sm">SUPPORT</h2>
+            <i
+              id="angle3"
+              class="fa-solid fa-angle-down transition-all duration-300 ease-in-out"
+            ></i>
+          </div>
+
+          <ul
+            id="third"
+            class="flex flex-col gap-2 mt-2 w-[80%] m-auto max-h-0 overflow-hidden opacity-0 transition-all duration-500 ease-in-out"
+          >
+            <li>
+              <a
+                href="/src/help.html"
+                class="relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full"
+                >Help</a
+              >
+            </li>
+            <li>
+              <a
+                href="/src/contact.html"
+                class="relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full"
+                >Contact</a
+              >
+            </li>
+            <li>
+              <a
+                href="/src/game_Guides.html"
+                class="relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full"
+                >Game Guides</a
+              >
+            </li>
+            <li>
+              <a
+                href="/src/tutorial.html"
+                class="relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full"
+                >Tutorial</a
+              >
+            </li>
+            <!-- <li>
+              <a
+                href="#"
+                class="relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full"
+                >Report a bug</a
+              >
+            </li>
+            <li>
+              <a
+                href="#"
+                class="relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full"
+                >Unban requests</a
+              >
+            </li>
+            <li>
+              <a
+                href="#"
+                class="relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full"
+                >DMCA</a
+              >
+            </li>
+            <li>
+              <a
+                href="#"
+                class="relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full"
+                >Manage Cookie</a
+              >
+            </li>
+            <li>
+              <a
+                href="#"
+                class="relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full"
+                >Settings</a
+              >
+            </li> -->
+          </ul>
+
+          <hr class="w-[80%] m-auto mt-2" />
+
+          <div
+            id="cMods"
+            class="title flex justify-between w-[80%] mt-5 h-10 p-4 items-center m-auto hover:text-primary-hover"
+          >
+            <h2 class="font-bold text-sm">SOCIAL</h2>
+            <i
+              id="angle4"
+              class="fa-solid fa-angle-down transition-all duration-300 ease-in-out"
+            ></i>
+          </div>
+
+          <ul
+            id="fourth"
+            class="flex flex-col gap-2 mt-2 w-[80%] m-auto max-h-0 overflow-hidden opacity-0 transition-all duration-500 ease-in-out"
+          >
+            <li>
+              <a
+                href="https://www.youtube.com/@AsifMahadi"
+                class="relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full"
+                >YouTube</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://discord.gg/k2M66rNXuu"
+                class="relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full"
+                >Discord</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://www.instagram.com/vector_by_asif/"
+                class="relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full"
+                >Instagram</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://twitch.tv/asif_mahadi"
+                class="relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full"
+                >Twitch</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://vt.tiktok.com/ZSCk8BJvp/"
+                class="relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full"
+                >TikTok</a
+              >
+            </li>
+          </ul>
+
+          <div
+            class="low flex flex-col w-[80%] justify-center items-center m-auto mt-5 gap-2"
+          >
+            <h2 class="text-md font-bold">SUPPORT ASIF MODS</h2>
+            <button
+              class="w-full bg-text rounded h-10 text-black hover:bg-primary-hover hover:scale-103 transition-all duration-300 ease-in-out"
+            >
+              Go Premium
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="footer-down flex flex-col-reverse justify-center items-center gap-5 mt-5 w-[80%] sm:w-[90%] md:w-[93%] lg:w-[82%] xl:w-[85%] 2xl:w-[68%] m-auto sm:mt-5 sm:flex-row sm:justify-between sm:p-4 md:p-0"
+      >
+        <div class="left">
+          <a
+            href="/src/index.html"
+            class="text-2xl font-bold text-text drop-shadow-[0_0_10px_#B0E4CC] transition-all duration-300 hover:drop-shadow-[0_0_12px_#B0E4CC]"
+            >Asif Mahadi</a
+          >
+        </div>
+        <div class="right flex justify-center items-center gap-5 text-xl">
+          <a href="https://discord.gg/k2M66rNXuu"
+            ><i
+              class="fa-brands fa-discord transistion-all duration-300 ease-in-out hover:scale-140 hover:text-primary-hover"
+            ></i
+          ></a>
+          <a href="https://vt.tiktok.com/ZSCk8BJvp/"
+            ><i
+              class="fa-brands fa-tiktok transistion-all duration-300 ease-in-out hover:scale-140 hover:text-primary-hover"
+            ></i
+          ></a>
+          <a href="https://twitch.tv/asif_mahadi"
+            ><i
+              class="fa-brands fa-twitch transistion-all duration-300 ease-in-out hover:scale-140 hover:text-primary-hover"
+            ></i
+          ></a>
+          <a href="https://www.youtube.com/@AsifMahadi"
+            ><i
+              class="fa-brands fa-youtube transistion-all duration-300 ease-in-out hover:scale-140 hover:text-primary-hover"
+            ></i
+          ></a>
+          <a href="https://www.instagram.com/vector_by_asif/"
+            ><i
+              class="fa-brands fa-instagram transistion-all duration-300 ease-in-out hover:scale-140 hover:text-primary-hover"
+            ></i
+          ></a>
+        </div>
+      </div>
+
+      <hr
+        class="w-[95%] sm:w-[90%] md:w-[95%] lg:w-[83%] xl:w-[85%] 2xl:w-[68%] m-auto mt-5"
+      />
+
+      <div
+        class="bottom flex text-sm flex-col justify-center items-center mt-5 w-[85%] m-auto text-center gap-3 sm:flex-row sm:justify-between sm:w-[90%] md:w-[93%] lg:w-[83%] xl:w-[85%] 2xl:w-[68%] md:p-0 sm:p-4"
+      >
+        <div class="leftb">
+          Copyright © 2026
+          <a
+            href="mailto:zayanhasantaj619@gmail.com?subject=Introduction&body=I%20would%20like%20to%20know%20more."
+            class="font-bold relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full"
+            >Zayan Hasan Taj
+          </a>
+          . All rights reserved.
+        </div>
+        <div class="rightb flex gap-3">
+          <a
+            class="relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full"
+            href="/src/Terms_of_service.html"
+            >Terms of Service</a
+          >
+          |
+          <a
+            class="relative transition-all duration-300 hover:text-primary-hover after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-hover after:transition-all after:duration-300 hover:after:w-full"
+            href="/src/privacy.html"
+            >Privacy Policy</a
+          >
+        </div>
+      </div>
+    </footer>
+
+    <button id="scrollTopBtn" class="fixed bottom-5 right-5 px-4 py-3 rounded bg-secondary-hover text-text hover:bg-primary-hover shadow-lg opacity-0 pointer-events-none transition-all duration-500 z-30">↑</button>
+
+    <!-- <script src="/src/script.js"></script> -->
+    <script src="/src/main.js"></script>
+    <script type="module" src="https://unpkg.com/@splinetool/viewer@1.12.96/build/spline-viewer.js"></script>
+  </body>
+</html>

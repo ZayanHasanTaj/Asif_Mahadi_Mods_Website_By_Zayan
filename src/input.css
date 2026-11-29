@@ -1,0 +1,249 @@
+@import "tailwindcss";
+
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+
+.scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.font-inter{
+    font-family: 'Inter', sans-serif;
+}
+
+
+/* Thin Animated Theme Scrollbar */
+
+::-webkit-scrollbar {
+    width: 4px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--scroll-track);
+}
+
+::-webkit-scrollbar-thumb {
+    border-radius: 999px;
+
+    background: linear-gradient(
+        180deg,
+        var(--scroll-1),
+        var(--scroll-2),
+        var(--scroll-3),
+        var(--scroll-4),
+        var(--scroll-1)
+    );
+
+    background-size: 100% 400%;
+
+    animation: neonScroll 6s linear infinite;
+
+    box-shadow:
+        0 0 5px var(--scroll-3),
+        0 0 10px var(--scroll-4),
+        0 0 15px var(--scroll-1);
+}
+
+::-webkit-scrollbar-thumb:hover {
+    box-shadow:
+        0 0 8px var(--scroll-2),
+        0 0 16px var(--scroll-3),
+        0 0 24px var(--scroll-4),
+        0 0 32px var(--scroll-1);
+}
+
+@keyframes neonScroll {
+    0% {
+        background-position: 0% 0%;
+    }
+
+    50% {
+        background-position: 0% 100%;
+    }
+
+    100% {
+        background-position: 0% 0%;
+    }
+}
+
+/* Color code all */
+
+/* #091413 , #285A48 , #408A71 , #B0E4CC */
+
+*{
+    box-sizing: border-box;
+}
+
+/* Global Card Animation */
+
+.card{
+    opacity: 1;
+    transform: translateY(0px);
+
+    transition:
+    opacity 0.4s ease,
+    transform 0.4s ease;
+}
+
+
+/* Tailwind Theme Variables */
+
+@theme{
+    --color-primary-text: var(--primary-text);
+    --color-primary-hover: var(--primary-hover);
+    --color-bg: var(--bg);
+    --color-text: var(--text);
+    --color-border: var(--border);
+    --color-secondary-hover: var(--secondary-hover);
+    --color-opacity-bg: var(--opacity-bg);
+    --color-input-hover: var(--input-hover);
+    --color-secondary-border: var(--secondary-border);
+}
+
+:root {
+  --primary-text: #E1DCC9;
+  --primary-hover: #6e4716;
+  --bg: #000000;
+  --text: #ffffff; /*#E1DCC9*/
+  --border: #E1DCC9;
+  --secondary-hover: #502800;
+  --opacity-bg: #ffffff21;
+  --secondary-border: #b0e4cc2d;
+  --input-hover: #b89e7731;
+
+    --scroll-track: #091413;
+    --scroll-1: #B0E4CC;
+    --scroll-2: #4ADE80;
+    --scroll-3: #285A48;
+    --scroll-4: #408A71;
+}
+
+[data-theme="light"] {
+  --primary-text: #fff;
+  --primary-hover: #4ADE80;
+  --bg: #091413;
+  --text: #B0E4CC;
+  --border: #B0E4CC;
+  --secondary-hover: #408A71;
+  --opacity-bg: #ffffff21;
+  --input-hover: #0f1f1d;
+  --secondary-border: #b0e4cc2d;
+
+    --scroll-track: #091413;
+    --scroll-1: #B0E4CC;
+    --scroll-2: #4ADE80;
+    --scroll-3: #285A48;
+    --scroll-4: #408A71;
+}
+
+[data-theme="purple"] {
+  --primary-text: #fff;
+  --primary-hover: #E49BA6;
+  --bg: #360f3e;
+  --text: #FFD3D5;
+  --border: #FFD3D5;
+  --secondary-hover: #92487A;
+  --opacity-bg: #ffffff21;
+  --secondary-border: #b0e4cc2d;
+  --input-hover: #40064c;
+  
+    --scroll-track: #360f3e;
+    --scroll-1: #FFD3D5;
+    --scroll-2: #E49BA6;
+    --scroll-3: #92487A;
+    --scroll-4: #5E2B5B;
+}
+
+[data-theme="white"] {
+  --primary-text: white;
+  --primary-hover: #EFE9E3;
+  --bg: #C9B59C;
+  --text: #F9F8F6;
+  --border: #F9F8F6;
+  --secondary-hover: #D9CFC7;
+  --opacity-bg: #ffffff21;
+  --secondary-border: #b0e4cc2d;
+  --input-hover: #928a68;
+
+    --scroll-track: #C9B59C;
+    --scroll-1: #F9F8F6;
+    --scroll-2: #EFE9E3;
+    --scroll-3: #D9CFC7;
+    --scroll-4: #B9AA99;
+}
+
+[data-theme="black"] {
+  --primary-text: #E1DCC9;
+  --primary-hover: #6e4716;
+  --bg: #000000;
+  --text: #ffffff; /*#E1DCC9*/
+  --border: #E1DCC9;
+  --secondary-hover: #502800;
+  --opacity-bg: #ffffff21;
+  --secondary-border: #b0e4cc2d;
+  --input-hover: #b89e7731;
+
+    --scroll-track: #000000;
+    --scroll-1: #E1DCC9;
+    --scroll-2: #B89E77;
+    --scroll-3: #6E4716;
+    --scroll-4: #502800;
+}
+
+[data-theme="green"] {
+  --primary-text: white;
+  --primary-hover: #E7E1B1;
+  --bg: #0D530E;
+  --text: #FBF5DD;
+  --border: #FBF5DD;
+
+  --secondary-hover: #306D29;
+  --opacity-bg: #ffffff21;
+  --secondary-border: #b0e4cc2d;
+  --input-hover: #0b8300;
+
+    --scroll-track: #0D530E;
+    --scroll-1: #FBF5DD;
+    --scroll-2: #E7E1B1;
+    --scroll-3: #306D29;
+    --scroll-4: #0B8300;
+}
+
+
+.search-item{
+    padding: 8px;
+    border-radius: 0.25rem;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+    /* width: 400px; */
+}
+
+.search-item:hover{
+    background-color: #ffffff21; /* Change to any color */
+}
+
+@keyframes pageFade {
+
+    0% {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+@keyframes swordShine {
+    from {
+        left: -50%;
+    }
+
+    to {
+        left: 100%;
+    }
+}
