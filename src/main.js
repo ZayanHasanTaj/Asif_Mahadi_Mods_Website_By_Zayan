@@ -846,21 +846,21 @@ function display(result) {
 
 // Open page when Enter key is pressed
 const pages = {
-    "gta5": "/src/gta.html",
-    "grand theft auto v": "/src/gta.html",
-    "gta sa": "/src/gtasa.html",
-    "gta san andreas": "/src/gtasa.html",
-    "rdr2": "/src/rdr2.html",
-    "rdr": "/src/rdr.html",
-    "red dead redemption 2": "/src/rdr2.html",
-    "red dead redemption": "/src/rdr.html",
-    "gta online": "/src/gta_online.html",
-    "minecraft": "/src/minecraft.html",
-    "gta vice city": "/src/gts_vice_city.html",
-    "meccha chameleon": "/src/meccha.html",
-    "need for speed heat": "/src/nfsheat.html",
-    "software all": "/src/software.html",
-    "deep knowledge": "/src/deep_knowledge.html"
+    "gta5": "./gta.html",
+    "grand theft auto v": "./gta.html",
+    "gta sa": "./gtasa.html",
+    "gta san andreas": "./gtasa.html",
+    "rdr2": "./rdr2.html",
+    "rdr": "./rdr.html",
+    "red dead redemption 2": "./rdr2.html",
+    "red dead redemption": "./rdr.html",
+    "gta online": "./gta_online.html",
+    "minecraft": "./minecraft.html",
+    "gta vice city": "./gts_vice_city.html",
+    "meccha chameleon": "./meccha.html",
+    "need for speed heat": "./nfsheat.html",
+    "software all": "./software.html",
+    "deep knowledge": "./deep_knowledge.html"
 };
 
 input1.addEventListener("keydown", function (e) {
